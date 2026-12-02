@@ -97,7 +97,9 @@ Each test starts a fresh manager session and prints the customer reply and execu
 | 6 | The customer asks to speak to a person. | Return a handoff summary for the current order. |
 | 7 | The customer reports a missing item while the order is still in transit. | Prepare a handoff because the policy requires a delivered order. |
 
+## Setup
 
+In Google Colab, open **Secrets**, add your Groq API key as `GROQ_API_KEY`, and enable **Notebook access**.
 
 ## Future Improvements
 
