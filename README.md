@@ -107,3 +107,9 @@ Each test starts a fresh manager session and prints the customer reply and execu
 - **Strengthen security.**<br> Verify that the signed-in customer owns the order and mask personal details in diagnostic logs.
 - **Support more customers.**<br> Store conversation state and orders in a database, then deploy the manager as a service that can handle multiple customer sessions.
 - **Connect human support.**<br> Send approved summaries to a support queue and confirm that a case was created before telling the customer it was sent.
+
+## Acknowledgments
+
+I built this assistant as my final project for SDAIA Academy’s *Advanced Agentic AI Systems Engineering* training program.
+
+[SDAIA on GitHub](https://github.com/SDAIAAcademy)
