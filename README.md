@@ -8,7 +8,7 @@ Missing-item complaints create repetitive work for food delivery support teams. 
 **Why AI agents are suitable** <br> 
 Many customers need help with the same issue, but each describes it differently. An agent can interpret the customer’s own words, connect a short follow-up to the original complaint, and ask for a detail only when it affects the outcome. I divided the work so each part has a clear responsibility. Intake interprets the complaint, Python checks the order and policy, and separate agents write and review the reply. This lets the assistant handle routine conversations and prepare the relevant details for support staff when a case needs human review.
 
-**Target users** <br>  
+**Target users** <br> 
 Customers use the assistant to report a missing item and find out what they can do next. Support staff are the intended users of the handoff summary, which records what the customer reported and why the case needs attention.
 
 ## Project Structure
